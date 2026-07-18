@@ -1,0 +1,46 @@
+body{
+    font-family: Arial, sans-serif
+    background-color #ece7e7;;
+}
+h1{
+    color: rgb(13, 111, 172);
+}
+form{
+    background-color:rgb(213, 205, 205);
+    text-align: center;
+    max-width: 350px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 15px rgb(239, 242, 242);
+
+}
+#myInput{
+    width: 50%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid rgba(25, 184, 187, 0.586);
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+label{
+    font-size: 1.5em;
+    font-weight: bold;
+}
+button{
+    margin: 15px;
+    background-color: rgb(172, 115, 226);
+    font-size: 1.5em;
+    border: none;
+    color: aliceblue;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(23, 231, 75);
+}
+#myP{
+    font-size: 1.75em;
+    font-weight: bold;
+}

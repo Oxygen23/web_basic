@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="templature.css">
+</head>
+<body>
+    <form>
+        <h1>Temperature conversion</h1><br>
+        <input  type="number" id="myInput" value="0"><br><br>
+        <input type="radio" id="toFahrenhait" name="unit">
+        <label for="toFahrenhait">Celsius ➡️ Fahrenhait</label><br><br>
+
+        <input type="radio" id="toCelsius" name="unit">
+        <label for="toCelsius"> Fahrenhait ➡️ Celsius</label><br><br>
+
+        <button type="button" id="myButton" onclick="convert()">submit</button>
+        <p id="myP"></p>
+    
+    </form>
+    <script src="templature.js"></script>
+</body>
+</html>
